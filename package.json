@@ -9,7 +9,7 @@
   "author": "z1c0",
   "license": "ISC",
   "dependencies": {
-    "@opentelemetry/core": "^1.14.0",
+    "@opentelemetry/core": "^2.8.0",
     "@opentelemetry/exporter-jaeger": "^1.14.0",
     "@opentelemetry/node": "^0.24.0",
     "@opentelemetry/tracing": "^0.24.0"
